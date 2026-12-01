@@ -21,11 +21,11 @@ Python | Java | Spring Boot | REST APIs
 
 ### 🎨 Frontend
 
-JavaScript (ES6+) | ReactJS | Angular | HTML5 | CSS3
+JavaScript | ReactJS | HTML5 | CSS3
 
 ### 🧩 Databases & Tools
 
-MySQL | MongoDB | Git 
+MySQL | Git 
 
 ### 🤖 AI & ML
 
