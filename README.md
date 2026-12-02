@@ -1,40 +1,26 @@
-<!--## Hi there 👋-->
 # 👋 Hi, I'm Saurabh Sapkal
-
-💻 Software Engineer | 🤖 AI/ML Enthusiast | 🚀 Continuous Learner
-
+💻 Software Engineer | 🤖 AI/ML 
 ---
-
 ## 🧠 About Me
-
-I'm a passionate developer focused on building **data-driven and scalable systems** across AI/ML, finance, and web technologies.
-
+I'm a passionate developer focused on building **data-driven and scalable systems** across AI/ML, finance.
 I enjoy combining **machine learning, quantitative analysis, and backend engineering** to solve real-world problems.
-
 ---
-
 ## 🧰 Tech Stack
 
-### 🖥️ Backend
-
-Python | Java | Spring Boot | REST APIs
-
-### 🎨 Frontend
-
-JavaScript | ReactJS | HTML5 | CSS3
-
-### 🧩 Databases & Tools
-
-MySQL | Git 
+### 🖥️ Programming
+Python | Java | C++ |
 
 ### 🤖 AI & ML
+Generative AI | LLMs | RAG | Agentic AI | Time-Series Forecasting | NLP | LangChain| LangGraph| LangSmith | Scikit-learn | PyTorch | XGBoost | LightGBM
 
-NLP | Deep learning | Gen AI | Agentic AI |
+### 🎨 Software Engineering
+FastAPI| SpringBoot |REST APIs | React | GitHub
+
+### 🧩 Databases & Tools
+PostgreSQL | pgvector | Pinecone
 
 ### ☁️ Cloud & DevOps
-
-AWS | Docker | Kubernetes | CI/CD
-
+Microsoft Azure | AWS | Docker| GitHub Actions
 ---
 
 ## 🌱 Currently Learning
@@ -49,29 +35,23 @@ AWS | Docker | Kubernetes | CI/CD
 ## 🚀 Projects
 
 ### 📊 Stock Forecasting & Portfolio Optimization
-
 Time-series forecasting with portfolio optimization and risk analysis
 
-### 📈 Options Volatility Trading Tool
+### 🎥 Multimodal LLMOps Video Compliance Platform
+Video intelligence pipeline using LangGraph, multimodal AI, evidence-grounded RAG, and LangSmith for automated compliance analysis.
 
-Options pricing, Greeks, and volatility-based trading strategies
+### ❄️ Cold Chain Logistics AI Copilot
+Agentic AI copilot for supply chain monitoring using LangGraph, RAG, Text-to-SQL, and operational telemetry.
 
-### 📰 AI News Aggregator
+### 💻 Codebase RAG Assistant
+AI-powered codebase exploration using GitHub integration, semantic code search, and context-aware Q&A with source citations.
 
-Content ingestion, ranking, and personalization using NLP
+### 📄 AI Document Review Platform
+Intelligent document processing using OCR, Azure AI, LLM-based information extraction, and automated business-rule validation.
 
-### 🎥 Multimodal LLMOps System
-
-Video → insights pipeline using LLMs and RAG architecture
-
+### 📚 Financial Filing RAG Assistant
+RAG-powered financial research assistant for SEC filings (10-K and 10-Q), semantic search, and source-grounded financial insights.
 ---
-
-## 🎯 Career Goals
-
-🚀 Become a high-impact Software/AI Engineer
-📊 Build quantitative trading & analytics systems
-🤖 Develop AI-powered real-world applications
-💬 Contribute to impactful open-source projects
 
 ---
 <!--
