@@ -14,13 +14,11 @@ Python | Java | C++ |
 Generative AI | LLMs | RAG | Agentic AI | Time-Series Forecasting | NLP | LangChain| LangGraph| LangSmith | Scikit-learn | PyTorch | XGBoost | LightGBM
 
 ### 🎨 Software Engineering
-FastAPI| SpringBoot |REST APIs | React | GitHub
+FastAPI| SpringBoot |REST APIs | React | GitHub 
 
-### 🧩 Databases & Tools
+### 🧩 Databases 
 PostgreSQL | pgvector | Pinecone
 
-### ☁️ Cloud & DevOps
-Microsoft Azure | AWS | Docker| GitHub Actions
 ---
 
 ## 🌱 Currently Learning
